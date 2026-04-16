@@ -1,0 +1,26 @@
+import java.util.Scanner;
+import java.util.*;
+public class Classsss {
+    public static void main(String[] args) {
+
+        Scanner teclado = new Scanner(System.in);
+
+        double millas, kilometros;
+
+        System.out.println("Ingresa la velocidad en millas por hora:");
+        millas = teclado.nextDouble();
+
+        
+        kilometros = millas * 1.609;
+
+        System.out.println("Velocidad en km/h: " + kilometros);
+        
+        if (kilometros > 100) {
+            System.out.println("Disminuye la velocidad");
+        } else {
+            System.out.println("Vas manejando seguro");
+        }
+
+        System.out.println("Programa realizado por: Escalante Gabriel");
+    }
+}
